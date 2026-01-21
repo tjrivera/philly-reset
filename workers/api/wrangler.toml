@@ -1,0 +1,14 @@
+name = "reset-api"
+main = "src/index.ts"
+compatibility_date = "2024-11-15"
+
+[vars]
+# REALTIME_MODEL = "gpt-realtime"
+# REALTIME_EXPIRES_IN = "600"
+# PROFILE_MODEL = "gpt-4o-mini"
+# ALLOWED_ORIGINS = "https://yourapp.example.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "reset-app"
+database_id = "c660f783-cea2-42fc-95ca-3d9f06ab36df"

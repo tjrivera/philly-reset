@@ -1,0 +1,15 @@
+name = "reset-etl"
+main = "src/index.ts"
+compatibility_date = "2024-11-15"
+
+[vars]
+ETL_ENABLED = "true"
+ETL_DRY_RUN = "false"
+
+[triggers]
+crons = ["0 */6 * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "reset-app"
+database_id = "c660f783-cea2-42fc-95ca-3d9f06ab36df"
